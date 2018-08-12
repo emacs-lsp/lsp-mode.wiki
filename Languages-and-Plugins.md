@@ -17,3 +17,4 @@
 | Groovy      | https://github.com/emacs-lsp/lsp-groovy        |        |
 | Ruby        | https://github.com/emacs-lsp/lsp-ruby          |        |
 | HTML        | https://github.com/emacs-lsp/lsp-html          |        |
+| Scala       | https://github.com/rossabaker/lsp-scala        |        |
