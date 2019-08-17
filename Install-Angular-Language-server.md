@@ -1,0 +1,1 @@
+Download https://marketplace.visualstudio.com/items?itemName=Angular.ng-template .vsix file and unzip it in `~/.angular/`. If you want to extract it somewhere else please make sure that  `lsp-clients-angular-language-server-command` is pointing to the right place. 
