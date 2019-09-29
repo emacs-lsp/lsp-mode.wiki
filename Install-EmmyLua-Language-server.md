@@ -1,0 +1,1 @@
+Download EmmyLua jar from [EmmyLua Language Server](https://github.com/EmmyLua/EmmyLua-LanguageServer) and store it in your `~/.emacs.d/` folder. If you want to store it in a different place change `lsp-clients-emmy-lua-jar-path` accordingly.
