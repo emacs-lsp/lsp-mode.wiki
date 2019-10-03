@@ -17,3 +17,4 @@ Check the logs (usually created in `<project-root>/.log/tsserver.log`.
 - https://github.com/pandell/typescript-plugin-css-modules
 - https://github.com/Microsoft/typescript-tslint-plugin
 - https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode 
+- https://github.com/Microsoft/typescript-styled-plugin
