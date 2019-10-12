@@ -4,7 +4,7 @@
 | CSS         | https://github.com/emacs-lsp/lsp-css           |        |
 | Javascript  | https://github.com/emacs-lsp/lsp-javascript    |        |
 | Vue         | https://github.com/emacs-lsp/lsp-vue           |        |
-| Python      | https://github.com/emacs-lsp/lsp-python        |        |
+| Python      | https://github.com/emacs-lsp/lsp-python        |Deprecated. lsp-mode has built-in support|
 | Rust        | https://github.com/emacs-lsp/lsp-rust          |        |
 | Haskell     | https://github.com/emacs-lsp/lsp-haskell       |        |
 | PHP         | https://github.com/emacs-lsp/lsp-php           |        |
