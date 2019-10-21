@@ -15,6 +15,6 @@
 
 ## rust-analyzer
 
-- lsp-rust-analyzer-syntax-tree
+- `lsp-rust-analyzer-syntax-tree` Display syntax tree for current buffer
 
-- lsp-rust-analyzer-status
+- `lsp-rust-analyzer-status` Display status information for rust-analyzer
