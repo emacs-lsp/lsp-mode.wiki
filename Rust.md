@@ -32,7 +32,9 @@ Display syntax tree for current buffer
 
 Display status information for rust-analyzer
 
-### `lsp-rust-analyzer-join-lines` Join selected lines into one, smartly fixing up whitespace and trailing commas
+### `lsp-rust-analyzer-join-lines` 
+
+Join selected lines into one, smartly fixing up whitespace and trailing commas
 
 before
 [[images/join_lines_before.png]]
