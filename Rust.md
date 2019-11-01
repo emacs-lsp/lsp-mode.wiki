@@ -1,26 +1,42 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [Customization](#customization)
-- [Commands](#commands)
+- [LSP support for Rust](#lsp-support-for-rust)
 - [RLS](#rls)
+    - [Customization](#customization)
 - [rust-analyzer](#rust-analyzer)
-    - [Commands](#commands-1)
+    - [Customization](#customization-1)
+    - [Commands](#commands)
+        - [`lsp-rust-analyzer-syntax-tree`](#lsp-rust-analyzer-syntax-tree)
+        - [`lsp-rust-analyzer-status`](#lsp-rust-analyzer-status)
+        - [`lsp-rust-analyzer-join-lines`](#lsp-rust-analyzer-join-lines)
     - [inlay-hints](#inlay-hints)
 
 <!-- markdown-toc end -->
 
-# Customization
+# LSP support for Rust
 
-- `lsp-rust-server` Choose LSP server
-
-# Commands
+- `lsp-rust-server` Choose LSP server (default is RLS)
 
 - `lsp-rust-switch-server` Switch priorities of lsp servers
 
 # RLS
 
+## Customization
+
+This is an incomplete list of the available options
+
+- `lsp-rust-rls-server-command` change command to start RLS
+
+- `lsp-rust-show-hover-context` turn off hover tooltips
+
 # rust-analyzer
+
+## Customization
+
+`lsp-rust-analyzer-server-command` change command to start rust-analyzer
+
+`lsp-rust-analyzer-server-display-inlay-hints` turn off inlay hints
 
 ## Commands
 
@@ -43,3 +59,7 @@ after
 [[images/join_lines_after.png]]
 
 ## inlay-hints
+
+`lsp-rust-analyzer-inlay-hints-mode` enables displaying of inlay hints
+
+NOTE: the inlay hints interact badly with the lsp-ui sideline, because it doesn't seem to consider the overlays in its width calculation, which often leads to lines wrapping around.
