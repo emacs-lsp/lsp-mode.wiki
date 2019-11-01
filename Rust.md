@@ -30,9 +30,10 @@
 
 - `lsp-rust-analyzer-join-lines` Join selected lines into one, smartly fixing up whitespace and trailing commas
 
-![before](images/join_lines_before.png)
+before
+[[images/join_lines_before.png]]
 
-![after](images/join_lines_after.png)
-
+after
+[[images/join_lines_after.png]]
 
 ## inlay-hints
