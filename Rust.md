@@ -3,11 +3,12 @@
 
 - [Customization](#customization)
 - [Commands](#commands)
-    - [RLS](#rls)
-    - [rust-analyzer](#rust-analyzer)
+- [RLS](#rls)
+- [rust-analyzer](#rust-analyzer)
+    - [Commands](#commands-1)
+    - [inlay-hints](#inlay-hints)
 
 <!-- markdown-toc end -->
-
 
 # Customization
 
@@ -17,10 +18,11 @@
 
 - `lsp-rust-switch-server` Switch priorities of lsp servers
 
+# RLS
 
-## RLS
+# rust-analyzer
 
-## rust-analyzer
+## Commands
 
 - `lsp-rust-analyzer-syntax-tree` Display syntax tree for current buffer
 
@@ -28,10 +30,9 @@
 
 - `lsp-rust-analyzer-join-lines` Join selected lines into one, smartly fixing up whitespace and trailing commas
 
-before
+![before](images/join_lines_before.png)
 
-[[images/join_lines_before.png]]
+![after](images/join_lines_after.png)
 
-after
 
-[[images/join_lines_after.png]]
+## inlay-hints
