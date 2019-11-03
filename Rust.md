@@ -36,7 +36,7 @@ This is an incomplete list of the available options
 
 `lsp-rust-analyzer-server-command` change command to start rust-analyzer
 
-`lsp-rust-analyzer-server-display-inlay-hints` turn off inlay hints
+`lsp-rust-analyzer-server-display-inlay-hints` toggle inlay hints
 
 ## Commands
 
