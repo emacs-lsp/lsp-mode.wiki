@@ -1,5 +1,9 @@
 Enable logging by adding `(setq lsp-log-io t)`.
 
+## Commands
+
+`lsp-workspace-show-log` Display the log buffer of WORKSPACE
+
 `lsp--erase-log-buffer` Delete contents of current lsp log buffer
 
 `lsp--erase-session-log-buffers` Erase log buffers of the running session
