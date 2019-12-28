@@ -11,6 +11,7 @@
         - [`lsp-rust-analyzer-status`](#lsp-rust-analyzer-status)
         - [`lsp-rust-analyzer-join-lines`](#lsp-rust-analyzer-join-lines)
     - [inlay-hints](#inlay-hints)
+    - [Macro expansion](#macro-expansion)
 
 <!-- markdown-toc end -->
 
