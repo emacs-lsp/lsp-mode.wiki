@@ -44,9 +44,13 @@ This is an incomplete list of the available options
 
 Display syntax tree for current buffer
 
+[[images/analyzer_syntax_tree.png]]
+
 ### `lsp-rust-analyzer-status`
 
 Display status information for rust-analyzer
+
+[[images/analyzer_status.png]]
 
 ### `lsp-rust-analyzer-join-lines` 
 
@@ -63,6 +67,8 @@ after
 `lsp-rust-analyzer-inlay-hints-mode` enables displaying of inlay hints
 
 NOTE: the inlay hints interact badly with the lsp-ui sideline, because it doesn't seem to consider the overlays in its width calculation, which often leads to lines wrapping around.
+
+[[images/analyzer_inlay_hints.png]]
 
 ## Macro expansion
 
