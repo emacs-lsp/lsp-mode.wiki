@@ -39,6 +39,22 @@ This is an incomplete list of the available options
 
 `lsp-rust-analyzer-server-display-inlay-hints` toggle inlay hints
 
+`lsp-rust-analyzer-max-inlay-hint-length` max inlay hint length
+
+`lsp-rust-analyzer-cargo-watch-enable` toggle cargo watch
+
+`lsp-rust-analyzer-cargo-watch-command` cargo watch command, e.g. `check` or `clippy`
+
+`lsp-rust-analyzer-cargo-watch-args` extra args passed to cargo watch command, should be specified as a vector of strings
+
+`lsp-rust-analyzer-use-client-watching` toggle client side watching
+
+`lsp-rust-analyzer-cargo-all-targets` should run cargo watch for all targets or not
+
+`lsp-rust-analyzer-exclude-globs` a list of glob patterns for Cargo package exclusion
+
+`lsp-rust-analyzer-enabled-feature-flags` a list of feature flags that should be enabled
+
 ## Commands
 
 ### `lsp-rust-analyzer-syntax-tree`
