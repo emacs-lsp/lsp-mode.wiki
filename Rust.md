@@ -96,3 +96,9 @@ Use your own function for displaying macro expansion by customizing `lsp-rust-an
 Formatted and highlighted result with the default function of rustic.
 
 [[images/macro_expansion.png]]
+
+## auto-import
+
+Get a list of possible auto import candidates with `lsp-execute-code-action`
+
+[[images/analyzer_auto_import.png]]
