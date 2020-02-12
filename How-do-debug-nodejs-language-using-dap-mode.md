@@ -30,3 +30,5 @@ _Note:_ some of the server commands have to be set before `lsp-mode` has started
 
 
 Screenshot:
+
+![debug nodejs](https://user-images.githubusercontent.com/13259670/74307748-f297d700-4d6e-11ea-8771-61cffea3bdd7.png)
