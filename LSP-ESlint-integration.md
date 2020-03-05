@@ -20,4 +20,7 @@ npm install -g eslint
 3. Invoke `M-x lsp` in html, js, ts buffers.
 4. Enjoy
 
-<a name="fn1">1</a>: Tilde expansion won't work as expected resulting in the string being appended to your project's root directory. eg: `/usr/local/src/my-app/\~/.vscode/extensions/...`
+<a name="fn1">1</a>: Tilde expansion won't work as expected resulting in the string being appended to your project's root directory. eg: `/usr/local/src/my-app/\~/.vscode/extensions/...`if you update the vscode extension regularly you could use something like ```(setq lsp-eslint-server-command
+       `("node"
+         ,(car (last (file-expand-wildcards "~/.vscode/extensions/dbaeumer.vscode-eslint-*/server/out/eslintServer.js")))
+         "--stdio"))```
