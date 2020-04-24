@@ -13,7 +13,7 @@
     - [inlay-hints](#inlay-hints)
     - [Macro expansion](#macro-expansion)
     - [auto-import](#auto-import)
-- [Caveats](Caveats)
+- [Caveats](#Caveats)
 <!-- markdown-toc end -->
 
 # LSP support for Rust
