@@ -103,3 +103,6 @@ Formatted and highlighted result with the default function of rustic.
 Get a list of possible auto import candidates with `lsp-execute-code-action`
 
 [[images/analyzer_auto_import.png]]
+
+## Caveats 
+- Rust Analyzer does not support disabling snippets - https://github.com/rust-analyzer/rust-analyzer/issues/2518
