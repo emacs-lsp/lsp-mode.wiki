@@ -40,6 +40,10 @@ This is an incomplete list of the available options
 
 `lsp-rust-analyzer-server-display-inlay-hints` toggle inlay hints
 
+`lsp-rust-analyzer-display-chaining-hints` show inlay type hints for method chains
+
+`lsp-rust-analyzer-display-parameter-hints` show function parameter name inlay hints at the call site
+
 `lsp-rust-analyzer-max-inlay-hint-length` max inlay hint length
 
 `lsp-rust-analyzer-cargo-watch-enable` toggle cargo watch
@@ -55,6 +59,10 @@ This is an incomplete list of the available options
 `lsp-rust-analyzer-exclude-globs` a list of glob patterns for Cargo package exclusion
 
 `lsp-rust-analyzer-enabled-feature-flags` a list of feature flags that should be enabled
+
+`lsp-rust-analyzer-lru-capacity` Number of syntax trees rust-analyzer keeps in memory
+
+`lsp-rust-analyzer-cargo-override-command` Advanced option, fully override the command rust-analyzer uses for checking. The command should include `--message=format=json` or similar option
 
 ## Commands
 
