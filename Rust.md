@@ -1,1 +1,1 @@
-For documentation, check [here](https://emacs-lsp.github.io/lsp-mode/lsp-rust/).
+For documentation, check [here](https://emacs-lsp.github.io/lsp-mode/page/lsp-rust/).
