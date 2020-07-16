@@ -22,5 +22,5 @@ npm install -g eslint
 
 <a name="fn1">1</a>: Tilde expansion won't work as expected resulting in the string being appended to your project's root directory. eg: `/usr/local/src/my-app/\~/.vscode/extensions/...`if you update the vscode extension regularly you could use something like ```(setq lsp-eslint-server-command
        `("node"
-         ,(expand-file-name (car (last (file-expand-wildcards "/home/eze/.vscode/extensions/dbaeumer.vscode-eslint-*/server/out/eslintServer.js"))))
+         ,(expand-file-name (car (last (file-expand-wildcards "~/.vscode/extensions/dbaeumer.vscode-eslint-*/server/out/eslintServer.js"))))
          "--stdio"))```
