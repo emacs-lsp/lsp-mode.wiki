@@ -1,1 +1,1 @@
-Welcome to the lsp-mode wiki!
+This Wiki is deprecated, check the [official documentation webpage](https://emacs-lsp.github.io/lsp-mode) for fore reliable info
