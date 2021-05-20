@@ -1,6 +1,6 @@
 ## Installation 
 
-1. Download the latest version of VScode ESlint from VScode marketplace and unzip it(alternatively, clone and build https://github.com/Microsoft/vscode-eslint). Make sure that `lsp-eslint-server-command` points to the correct location<sup>[1](#fn1)</sup>
+1. Download the latest version of VScode ESlint from VScode marketplace and unzip it(alternatively, clone and build https://github.com/Microsoft/vscode-eslint). Make sure to use verson `2.1.14` and that `lsp-eslint-server-command` points to the correct location<sup>[1](#fn1)</sup>
 .
 
 ``` elisp
